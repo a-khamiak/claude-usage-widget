@@ -36,6 +36,19 @@ Refined spec (shown as vector tiles in chat; replaces §3.2 sizes once applied, 
 - v0.2.0 confirmed on the phone (21:08): new layout live. The ≥80% red warning state (session number and burst in red) feels like too much; try the clay/burst orange for the warning instead of red (revisits D9/D10; keep red for the full-red limit tile?). Next build.
 - Release notes: tell him to open the APK link in the Brave app itself; the Claude app's in-app browser gets stuck at "Downloading…" and never saves the file. Next build.
 
+## Brief for v0.3: usage breakdown on the widget (2 Dec, Aliaksei, from his phone; backlog only)
+This entry is the brief, not the spec. Order: brief → one spec session (data check, discovery, expert round, mockups, SPEC update) → build → independent review → fix, harden, release → learning review.
+
+His brief:
+- The usage page on claude.ai in the browser shows much more than the widget: a breakdown of which models and which modes were used, and more. Consider adding that in: sort what is there, what is useful, and how each item is best shown.
+- Consider different widget sizes, or a swipe screen. This reopens D15 (see "Revisit a second card you swipe to" under Other ideas).
+- Design it through an expert round: experts arguing for and against with the best-fit frameworks, to a verdict. Use his design principles (low cognitive load among them) plus the established rules and research on widget design, app icons and glanceable displays: correct, non-redundant, essential information in a small space.
+
+For the spec session:
+1. Data check first, before any design. The endpoint answers with a list of limits, each with a kind (SPEC §6.2 `fields`); the widget keeps only `session` and `weekly_all`. List every kind and field the answer carries today and compare with the usage page read as text. What the page shows but the endpoint doesn't carry may be out of reach for the widget: then the version shrinks to what is available, or stops there.
+2. Sort each available item by the decision it helps him make: keep on the tile, move to a larger size or a second card, or leave out.
+3. The Milestone 2 (M2) polish notes above fold into this session: the layout is reopened anyway, so one design pass and one build.
+
 ## Other ideas
-- Revisit a second card you swipe to (26 Nov, Aliaksei). It was considered in the spec chat and dropped by D15 ("no flip-through pages"): the week reset went onto the main tile instead. Review in M2 against what a second card would show that the main tile can't. Note: a swipeable widget needs a different build (a stack of cards fed by the app), not just a new drawing.
+- Revisit a second card you swipe to (26 Nov, Aliaksei; raised again 2 Dec in the v0.3 brief above). It was considered in the spec chat and dropped by D15 ("no flip-through pages"): the week reset went onto the main tile instead. Review in M2 against what a second card would show that the main tile can't. Note: a swipeable widget needs a different build (a stack of cards fed by the app), not just a new drawing.
 - Widget picker preview image that looks like the real tile.

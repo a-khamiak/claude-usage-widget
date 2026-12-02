@@ -23,6 +23,12 @@ Next chat: **"Claude Usage Widget · v0.2 · M2 polish"**. Start from SPEC.md + 
 - M3: Dependabot PRs for AGP 9.5.3 and Gradle wrapper 9.9.2 fail CI (major bumps, D16); Kotlin 2.4.21 and mockwebserver 5.5.1 pass. Then the full §11 hardening list.
 - Build cadence: he drops notes over days; save them to BACKLOG.md only, build when he says "build".
 
+## Update 2 Dec: brief for v0.3 logged (idea drop from his phone; nothing built or decided)
+Next chat, on his go: **"Claude Usage Widget · v0.3 · design session"**. Start from SPEC.md + BACKLOG.md "Brief for v0.3" + this section only.
+- It replaces "Claude Usage Widget · v0.2 · M2 polish": the M2 inputs listed above fold into it (the layout is reopened anyway, so one design pass and one build).
+- First step is the data check in the brief (what the endpoint answer carries beyond `session` and `weekly_all`); no design work before it.
+- Its output is the updated SPEC (decisions with this chat as source), then the build in the next chat.
+
 The step list below is the original M1 plan, kept for the record.
 
 ## Exact next steps (in order)
